@@ -158,6 +158,11 @@ The sample results above were generated from the following prompt:
     - Claude Code skill for taking a product from zero to one with phase gates: references, naming and trademark checks, style frames, a UI build loop, launch and shipping
     - MIT, Markdown and Python scripts
 
+
+* **Cursor DeepSeek Template**
+    - https://github.com/bshx2024/cursor-deepseek-template
+    - Starter configuration (`.cursorrules`, `.cursor/rules/deepseek.mdc`, `.env.example`, and a Node.js connection test script) for running Cursor, Claude Code CLI, and Cline / Roo Code through the APIVALE OpenAI- and Anthropic-compatible gateway
+    - MIT, JavaScript (Node.js) and Markdown
 ## Unmaintained Tools
 
 * **Codai**
