@@ -158,6 +158,11 @@ The sample results above were generated from the following prompt:
     - Claude Code skill for taking a product from zero to one with phase gates: references, naming and trademark checks, style frames, a UI build loop, launch and shipping
     - MIT, Markdown and Python scripts
 
+* **Mint Three.js Skills & Visual QA**
+    - https://github.com/mintdotgg/mint-threejs-skills
+    - Open-source Agent Skills and Playwright headless visual QA harness (`mint-threejs-qa`) for Claude Code, Codex, and Cursor to build Three.js / WebGL 3D scenes, load 8,500+ free CC0 GLB models via Mint 3D MCP (`https://mint.gg/3d-mcp-server`), and verify multi-angle renders automatically
+    - MIT, Markdown and TypeScript
+
 ## Unmaintained Tools
 
 * **Codai**
