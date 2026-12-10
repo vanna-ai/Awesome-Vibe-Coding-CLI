@@ -106,6 +106,12 @@ The sample results above were generated from the following prompt:
     - Live status for every session (working, waiting for you, done), permission prompts as cards you can answer on the PC or from a paired phone, optional per-session Git worktrees (Merge Studio, beta), a Git window, live preview and per-project memory as Markdown notes exposed to Claude over MCP
     - MIT, TypeScript (Electron), Windows 10/11
 
+* **PzzaCode**
+    - https://github.com/pzzaworks/pzza-code
+    - PzzaCode is a macOS desktop app that runs Claude Code, Codex, Gemini CLI, OpenCode and 25 other coding agent CLIs, or plain shells, in a grid of tmux-backed tiles that keep running after the app closes.
+    - Git worktree tasks and Best of N races that land as a pull request or merge, one prompt broadcast to many sessions, an inbox for approval prompts, line-level diff review, and remote devices over SSH with automatic port forwarding
+    - MIT, Rust and TypeScript (Tauri 2), macOS on Apple Silicon
+
 ### Other Tools
 * **Vibe Compiler (vibec)**
     - https://github.com/Strawberry-Computer/vibe-compiler
