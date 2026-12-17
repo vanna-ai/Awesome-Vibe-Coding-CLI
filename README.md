@@ -130,6 +130,11 @@ The sample results above were generated from the following prompt:
     - Mod for the Claude Code CLI that sets the model and reasoning effort of each subagent: asks first, recommends by task kind, or applies a saved default over the agent's request
     - MIT, TypeScript, no network calls
 
+* **computer-use-mini**
+    - https://github.com/joenayer/computer-use-mini
+    - Background desktop and signed-in Chrome automation MCP server for Linux, macOS, and Windows that uses native accessibility trees and `since='latest'` ARIA diffs without stealing window focus
+    - MIT / Apache-2.0, Rust single binary
+
 * **Session Panel for Claude Code**
     - https://github.com/bkaluza/vscode-claude-panel
     - VS Code extension with a sidebar panel for the Claude Code CLI sessions you run in terminals: live status (working, idle, needs you), running subagents and context usage for each session
