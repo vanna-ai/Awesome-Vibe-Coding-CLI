@@ -158,6 +158,12 @@ The sample results above were generated from the following prompt:
     - Claude Code skill for taking a product from zero to one with phase gates: references, naming and trademark checks, style frames, a UI build loop, launch and shipping
     - MIT, Markdown and Python scripts
 
+* **BlenderAPI Remote MCP**
+    - https://github.com/BlenderAPI/blenderapi-mcp
+    - Agent skill (`SKILL.md`) and remote MCP configs for Claude Code, Codex, Cursor and VS Code that preflight, quote and render Blender `.blend` scenes in Cycles on cloud GPUs, with a hard spend cap per job and SHA-256 verified frames
+    - Includes a `bpy` preflight script and a multipart uploader for scenes up to 5 GiB; rendering is a paid hosted service
+    - MIT, Markdown, Python and Shell
+
 ## Unmaintained Tools
 
 * **Codai**
