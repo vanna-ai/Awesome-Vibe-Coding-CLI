@@ -158,6 +158,11 @@ The sample results above were generated from the following prompt:
     - Claude Code skill for taking a product from zero to one with phase gates: references, naming and trademark checks, style frames, a UI build loop, launch and shipping
     - MIT, Markdown and Python scripts
 
+* **Claude Limit Saver**
+  - https://github.com/aaqilmohamedkt/claude-limit-saver
+  - Local Rust CLI that compresses prompts/context, estimates tokens, dedupes logs, compacts JSON, summarizes long chats, and tracks usage budgets so Claude limits last longer. Zero dependencies, no network; `cargo install claude-limit-saver`.
+  - MIT, Rust
+
 ## Unmaintained Tools
 
 * **Codai**
