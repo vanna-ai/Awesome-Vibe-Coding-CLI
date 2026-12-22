@@ -158,6 +158,21 @@ The sample results above were generated from the following prompt:
     - Claude Code skill for taking a product from zero to one with phase gates: references, naming and trademark checks, style frames, a UI build loop, launch and shipping
     - MIT, Markdown and Python scripts
 
+* **Trodden**
+    - https://github.com/pzzaworks/trodden
+    - Reads the session logs of Claude Code, Codex, OpenCode and 14 more agents, finds the files they looked for and never found, and writes signs to the real ones
+    - MIT, Rust
+
+* **Byheart**
+    - https://github.com/pzzaworks/byheart
+    - Tells code an agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages, as a report or a hook
+    - MIT, Rust
+
+* **Unsaid**
+    - https://github.com/pzzaworks/unsaid
+    - Gives one prompt to several coding agent CLIs, or to one of them several times, and lists the decisions the prompt left open
+    - MIT, Rust
+
 ## Unmaintained Tools
 
 * **Codai**
