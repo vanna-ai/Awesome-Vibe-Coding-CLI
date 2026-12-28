@@ -106,6 +106,12 @@ The sample results above were generated from the following prompt:
     - Live status for every session (working, waiting for you, done), permission prompts as cards you can answer on the PC or from a paired phone, optional per-session Git worktrees (Merge Studio, beta), a Git window, live preview and per-project memory as Markdown notes exposed to Claude over MCP
     - MIT, TypeScript (Electron), Windows 10/11
 
+* **Mel**
+    - https://www.openmel.dev
+    - Mel is an agentic terminal for macOS, Windows, Linux and VS Code where a team of AI agents plans, builds, tests and ships code together, and you approve every command and edit.
+    - Works with Claude, GPT, Gemini, DeepSeek, Kimi and more in one place; free with your own API key, with paid plans for hosted credits
+    - Proprietary; iPhone and Android apps to follow and approve work from your phone
+
 ### Other Tools
 * **Vibe Compiler (vibec)**
     - https://github.com/Strawberry-Computer/vibe-compiler
