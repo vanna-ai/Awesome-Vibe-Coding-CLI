@@ -158,6 +158,11 @@ The sample results above were generated from the following prompt:
     - Claude Code skill for taking a product from zero to one with phase gates: references, naming and trademark checks, style frames, a UI build loop, launch and shipping
     - MIT, Markdown and Python scripts
 
+* **QuoteMem**
+    - https://github.com/QuoteMem/QuoteMem
+    - Memory service for coding assistants that keeps the original quote and earlier versions of each memory on your computer. Requires a chat model API key.
+    - MIT, Python and JavaScript
+
 ## Unmaintained Tools
 
 * **Codai**
