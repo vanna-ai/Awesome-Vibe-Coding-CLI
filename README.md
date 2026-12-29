@@ -106,6 +106,10 @@ The sample results above were generated from the following prompt:
     - Live status for every session (working, waiting for you, done), permission prompts as cards you can answer on the PC or from a paired phone, optional per-session Git worktrees (Merge Studio, beta), a Git window, live preview and per-project memory as Markdown notes exposed to Claude over MCP
     - MIT, TypeScript (Electron), Windows 10/11
 
+* **Align**
+    - https://github.com/kevinflynn0503/align
+    - On Apple Silicon Macs, Align runs local Claude Code, Codex and OpenCode tasks in separate Git worktrees and shows each candidate diff and its check results before merge.
+
 ### Other Tools
 * **Vibe Compiler (vibec)**
     - https://github.com/Strawberry-Computer/vibe-compiler
