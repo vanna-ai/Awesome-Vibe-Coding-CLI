@@ -158,6 +158,11 @@ The sample results above were generated from the following prompt:
     - Claude Code skill for taking a product from zero to one with phase gates: references, naming and trademark checks, style frames, a UI build loop, launch and shipping
     - MIT, Markdown and Python scripts
 
+* **claude-kk**
+    - https://github.com/kk43994/claude-kk
+    - Desktop setup client for Claude Code: installs prerequisites, writes the local configuration, and adds health checks, repair/updates and a quota HUD, so first-time users get a working local environment without hand-editing config files
+    - No accounts or API endpoints provided — you sign in with your own Anthropic account and connect directly; no guarantee against account bans. Website: https://claude.kk666.best , status: https://claude.kk666.best/status
+
 ## Unmaintained Tools
 
 * **Codai**
