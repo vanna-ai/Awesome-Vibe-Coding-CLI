@@ -179,3 +179,4 @@ The sample results above were generated from the following prompt:
 * **Smol AI**
     - https://github.com/smol-ai/developer
 - [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril) - Open-source developer tool with an amazing desktop & web UI that handles parallel Git worktrees, programmatic verifications, and agent review loops
+- [9RouterX](https://github.com/yanstd888/9routerx) - Self-hosted MIT Go LLM gateway with automatic failover, per-key spend budgets, free-tier routing, and a built-in MCP server for Claude Code, Codex, Cline, and OpenCode ([docs](https://9routerx.yanstd.dev/))
